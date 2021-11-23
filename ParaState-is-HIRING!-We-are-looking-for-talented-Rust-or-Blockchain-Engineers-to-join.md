@@ -82,7 +82,8 @@ Requirements:
 
 You are:
 * A self-starter who enjoys working in a hands-on, dynamic and highly collaborative environment
-* You will work directly with the engineering team and be responsible for:
+
+You will work directly with the engineering team and be responsible for:
 * Develop strategy and planning for developer-facing programs including advocacy, developer tools, support and mentorship, evangelism, education, blog content and more
 * Be the voice, eyes, ears of the ParaState community by speaking with, observing, listening to, and engaging developers directly all over the world
 * Work with internal stakeholders across product, engineering, data, and growth to build strong bi-directional feedback loops and influence roadmaps
