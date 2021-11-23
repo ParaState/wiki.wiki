@@ -92,6 +92,7 @@ You will work directly with the engineering team and be responsible for:
 * Speak at conferences, meetups, and events
 * Participate in, mentor, and judge hackathons
 * Contribute content, documentation, and insights that support a world-class developer experience
+
 Requirements:
 * 3+ years experience in a developer, developer manager, developer growth, or developer relations role
 * Experience with APIs, developer communities, open-source and developer ecosystems
@@ -104,5 +105,5 @@ Requirements:
 All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. 
 
 
-We are looking forward to hearing from you! 
+Send your CV to [inquiry@parastate.io](mailto:inquiry@parastate.io). We are looking forward to hearing from you! 
 
